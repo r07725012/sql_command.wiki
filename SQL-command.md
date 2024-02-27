@@ -1,0 +1,1 @@
+* 判斷是否為null: is (not) null
